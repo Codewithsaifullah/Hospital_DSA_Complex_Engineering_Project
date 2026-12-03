@@ -1,0 +1,6 @@
+id,name,age,gender,phone,symptoms,severity,status,doctor,bed,arrival
+"P1001","Areeba Ahmed","21","Female","03001234567","Road accident - demo case","CRITICAL","WAITING","","","1"
+"P1002","Hamza Ali","34","Male","03011234567","Chest discomfort - demo case","HIGH","WAITING","","","2"
+"P1003","Sana Khan","27","Female","03021234567","High fever - demo case","MEDIUM","WAITING","","","3"
+"P1004","Bilal Hussain","42","Male","03031234567","Minor injury - demo case","LOW","WAITING","","","4"
+"P1005","Maham Raza","19","Female","03041234567","Breathing difficulty - demo case","HIGH","WAITING","","","5"
