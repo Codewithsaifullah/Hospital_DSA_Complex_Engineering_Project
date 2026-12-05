@@ -4,10 +4,10 @@
 **Assignment title:** Intelligent Hospital Emergency and Resource Management System using Data Structures and Algorithms  
 **Subject:** Data Structures and Algorithms (DSA)  
 **Assigned by:** Professor Dr. Irfana Memon  
-**Developed by:** Saifullah Ashique (25CSE27) 
+**Developed by:** Saifullah Ashique (25CSE27) – Individual Project  
 **Department:** Computer Systems Engineering  
 **Technology:** Java Swing, manually implemented DSA, CSV file handling  
-**Copyright:** © 2026 – Project team. All rights reserved.
+**Copyright:** © 2026 – Saifullah Ashique (25CSE27). All rights reserved.
 
 ## Staff login
 Use the credentials in `LOGIN_CREDENTIALS.txt`:
@@ -52,8 +52,8 @@ This is a classroom simulation, not a real hospital information system or clinic
 
 
 ## Visual refresh
-The latest build includes gradient depth-style buttons with hover/pressed states, improved tab navigation, dashboard quick actions, refined patient registration fields, and a vector project/team identity panel on About.
+The latest build includes gradient depth-style buttons with hover/pressed states, improved tab navigation, dashboard quick actions, refined patient registration fields, and a vector project identity panel on About.
 
 
 ## Login-first and navigation visibility update
-The application now opens the staff login screen first on every fresh launch. The main workspace is created only after valid authentication. Login footer credits 25CSE04, 25CSE09 and 25CSE27; the About page includes QUEST Nawabshah and 25 Batch / DSA details. Navigation tabs use a custom-painted hover/selected state with explicit text colours to keep labels readable.
+The application now opens the staff login screen first on every fresh launch. The main workspace is created only after valid authentication. Login footer credits Saifullah Ashique (25CSE27); the About page includes the individual developer identity, QUEST Nawabshah and 25 Batch / DSA details. Navigation tabs use a custom-painted hover/selected state with explicit text colours to keep labels readable.

@@ -18,7 +18,8 @@ Design an academic desktop application titled **Intelligent Hospital Emergency a
 - GUI: Java Swing.
 - Persistence: TXT/CSV file handling, no database.
 - DSA structures must be implemented manually, not substituted by Java Collections for the core algorithm demonstrations.
-- Team: 25CSE04, 25CSE09, 25CSE27.
+- Project mode: Individual.
+- Developer: Saifullah Ashique (25CSE27).
 - Faculty: Professor Dr. Irfana Memon.
 - Department: Computer Systems Engineering.
 
