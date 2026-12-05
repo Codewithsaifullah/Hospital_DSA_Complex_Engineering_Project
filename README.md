@@ -4,7 +4,7 @@
 **Assignment title:** Intelligent Hospital Emergency and Resource Management System using Data Structures and Algorithms  
 **Subject:** Data Structures and Algorithms (DSA)  
 **Assigned by:** Professor Dr. Irfana Memon  
-**Developed by:** 25CSE04, 25CSE09, 25CSE27 (in this exact order)  
+**Developed by:** Saifullah Ashique (25CSE27) 
 **Department:** Computer Systems Engineering  
 **Technology:** Java Swing, manually implemented DSA, CSV file handling  
 **Copyright:** © 2026 – Project team. All rights reserved.
